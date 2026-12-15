@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Landschaftsarchitekt Langeoog | Spielplätze &amp; Freianlagen | 3F-DESIGN</title>
-<meta name="description" content="3F-DESIGN Landschaftsarchitektur von Marko Schurig auf Langeoog: Planung von Spielplätzen, Kita-Außenanlagen und Gärten nach HOAI. Form, Farbe, Funktion. Jetzt anfragen.">
+<title>Landschaftsarchitekt für Spielplätze, Kitas &amp; Gärten | 3F-DESIGN</title>
+<meta name="description" content="Landschaftsarchitekt Marko Schurig plant Spielplätze, Kita-Außenanlagen und Gärten, von der Idee bis zur Bauleitung. Persönlich, nach HOAI. Jetzt Projekt anfragen.">
 <link rel="canonical" href="https://3f-design.de/">
 <meta name="theme-color" content="#0c2b2a">
-<meta property="og:title" content="3F-DESIGN Landschaftsarchitektur, Langeoog">
+<meta property="og:title" content="3F-DESIGN Landschaftsarchitektur">
 <meta property="og:description" content="Spielplätze, Kita-Außenanlagen und Gärten. Geplant mit Form, Farbe und Funktion.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/garten.jpg">
@@ -53,6 +53,8 @@ nav a:hover{opacity:1}
 .hero h1 em{font-style:normal;color:#5be3d3}
 .hero p{max-width:560px;margin:26px 0 34px;font-size:clamp(17px,2vw,20px);opacity:.93}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-points{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:14px;opacity:.92}
+.hero-points li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#5be3d3;margin-right:9px}
 .scrollhint{position:absolute;z-index:2;right:32px;bottom:40px;width:2px;height:70px;background:rgba(255,255,255,.3);overflow:hidden}
 .scrollhint::after{content:"";position:absolute;left:0;top:-40%;width:100%;height:40%;background:#5be3d3;animation:drip 2s infinite}
 @keyframes drip{to{top:110%}}
@@ -114,6 +116,14 @@ section{padding:120px 0}
 .svc li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:2px;background:var(--teal)}
 
 /* Phasen */
+.whofor{padding-bottom:40px}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.who>div{background:var(--white);border-radius:18px;padding:30px 28px;box-shadow:0 20px 40px -28px rgba(12,43,42,.35)}
+.who h3{font-size:24px}.who p{color:var(--muted);margin-top:10px}
+.midcta{background:var(--teal);color:#04201e;padding:70px 0}
+.midcta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.midcta h2{font-size:clamp(28px,3.6vw,44px);max-width:22ch}
+.midcta .btn{background:var(--ink);color:#fff}.midcta .btn:hover{background:#000}
 .phases{background:var(--white)}
 .phase-list{margin-top:60px;position:relative;display:grid;gap:0}
 .phase-line{position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:rgba(12,43,42,.12)}
@@ -172,11 +182,17 @@ footer a{text-decoration:none;margin-left:18px}
 .rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}
 
 /* Lightbox */
+.stickybar{display:none}
 .lb{position:fixed;inset:0;background:rgba(5,20,19,.94);z-index:100;display:none;place-items:center;padding:30px;cursor:zoom-out}
 .lb.open{display:grid}
 .lb img{max-width:94vw;max-height:90vh;object-fit:contain;border-radius:8px}
 
 @media(max-width:900px){
+ .stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);padding:10px 14px;gap:10px;box-shadow:0 -6px 20px rgba(0,0,0,.3)}
+ .stickybar a{flex:1;text-align:center;padding:13px;border-radius:999px;border:1.5px solid rgba(255,255,255,.4);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+ .stickybar a.p{background:var(--teal);border-color:var(--teal);color:#04201e}
+ footer{padding-bottom:84px}
+ .who{grid-template-columns:1fr}
  section{padding:80px 0}
  .intro,.svc,.about .grid,.contact .grid,.f3-grid{grid-template-columns:1fr;gap:34px}
  .svc.rev .svc-img{order:0}
@@ -219,7 +235,7 @@ footer a{text-decoration:none;margin-left:18px}
     {"@type":"Question","name":"Was macht ein Landschaftsarchitekt?","acceptedAnswer":{"@type":"Answer","text":"Ein Landschaftsarchitekt plant Außenanlagen, Gärten, Spielplätze und Freiflächen von der ersten Idee bis zur Umsetzung und begleitet die Bauausführung."}},
     {"@type":"Question","name":"Planen Sie auch Spielplätze für Kitas und Gemeinden?","acceptedAnswer":{"@type":"Answer","text":"Ja, Spielplätze und Kita-Außenanlagen gehören zu meinen Projekten, zum Beispiel Naturspielplätze mit Holzgeräten."}},
     {"@type":"Question","name":"Wie wird die Planung abgerechnet?","acceptedAnswer":{"@type":"Answer","text":"Als Landschaftsarchitekt arbeite ich nach der HOAI, der Honorarordnung für Architekten und Ingenieure. Nach einem ersten Gespräch erhalten Sie ein Angebot."}},
-    {"@type":"Question","name":"Arbeiten Sie nur auf Langeoog?","acceptedAnswer":{"@type":"Answer","text":"Mein Büro sitzt auf Langeoog. Wo ich Projekte plane, besprechen wir gern in einem ersten Gespräch."}},
+    {"@type":"Question","name":"In welcher Region sind Sie tätig?","acceptedAnswer":{"@type":"Answer","text":"Ich plane für Auftraggeber in der Region und darüber hinaus. Ob Ihr Projekt passt, klären wir im ersten Gespräch."}},
     {"@type":"Question","name":"Wie starte ich ein Projekt mit 3F-DESIGN?","acceptedAnswer":{"@type":"Answer","text":"Rufen Sie an oder schreiben Sie mir kurz, worum es geht. Wir klären Ziel, Fläche und Rahmen und legen den nächsten Schritt fest."}}
    ]
   }
@@ -254,12 +270,13 @@ footer a{text-decoration:none;margin-left:18px}
 <section class="hero" style="padding:0">
  <div class="hero-bg" id="heroBg" role="img" aria-label="Gestalteter Garten mit Rasenfläche, Staudenbeeten und Gartenhaus"></div>
  <div class="wrap">
-  <h1>Landschafts&shy;architektur <em>von der Insel</em> Langeoog</h1>
-  <p>Ich plane Spielplätze, Kita-Außenanlagen und Gärten. Mit klarer Form, durchdachter Farbe und echter Funktion.</p>
+  <h1>Landschafts&shy;architektur für <em>Spielplätze, Kitas</em> und Gärten</h1>
+  <p>Ich plane Außenanlagen, die gut aussehen und im Alltag funktionieren, von der ersten Skizze bis zur Bauleitung. Schildern Sie mir kurz Ihr Vorhaben, ich melde mich persönlich.</p>
   <div class="cta">
-   <a class="btn" href="tel:+491712211455">Jetzt anrufen</a>
-   <a class="btn ghost" href="#kontakt">Projekt anfragen</a>
+   <a class="btn" href="#kontakt">Projekt anfragen</a>
+   <a class="btn ghost" href="tel:+491712211455">0171 2211455</a>
   </div>
+  <ul class="hero-points"><li>Persönlich vom Landschaftsarchitekten</li><li>Planung bis Bauleitung</li><li>Abrechnung nach HOAI</li></ul>
  </div>
  <div class="scrollhint" aria-hidden="true"></div>
 </section>
@@ -276,7 +293,7 @@ footer a{text-decoration:none;margin-left:18px}
   </div>
   <div class="rv d1">
    <p>Ein Spielplatz muss Kinder begeistern und sicher sein. Ein Garten soll schön aussehen und im Alltag funktionieren. Das gelingt, wenn Gestaltung und Nutzung von Anfang an zusammen gedacht werden.</p>
-   <p>Ich bin Marko Schurig, Landschaftsarchitekt mit Büro auf Langeoog, eingetragen bei der Architektenkammer Niedersachsen. Ich begleite Ihr Projekt von der ersten Skizze bis zur fertigen Fläche.</p>
+   <p>Ich bin Marko Schurig, Landschaftsarchitekt, eingetragen bei der Architektenkammer Niedersachsen. Ich begleite Ihr Projekt von der ersten Skizze bis zur fertigen Fläche und bin Ihr fester Ansprechpartner.</p>
   </div>
  </div>
 </section>
@@ -370,6 +387,17 @@ footer a{text-decoration:none;margin-left:18px}
  </div>
 </section>
 
+<section class="whofor" id="fuer-wen">
+ <div class="wrap">
+  <h2 class="h2 rv">Für wen ich plane</h2>
+  <div class="who">
+   <div class="rv"><h3>Kitas und Schulen</h3><p>Außenanlagen, in denen Kinder spielen, lernen und sich bewegen können.</p></div>
+   <div class="rv d1"><h3>Gemeinden und Träger</h3><p>Spielplätze und öffentliche Freiflächen, die sicher, robust und pflegbar sind.</p></div>
+   <div class="rv d2"><h3>Private Bauherren</h3><p>Gärten und Freianlagen mit eigenem Charakter für Haus und Grundstück.</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="phases" id="ablauf">
  <div class="wrap">
   <h2 class="h2 rv">So läuft ein Projekt ab</h2>
@@ -397,13 +425,20 @@ footer a{text-decoration:none;margin-left:18px}
  </div>
 </section>
 
+<section class="midcta" aria-label="Projekt anfragen">
+ <div class="wrap">
+  <h2 class="rv">Ihr Vorhaben ist geplant, aber noch nicht gezeichnet?</h2>
+  <div class="rv d1" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#kontakt">Projekt anfragen</a><a class="btn" style="background:transparent;border:1.5px solid #04201e;color:#04201e" href="tel:+491712211455">Jetzt anrufen</a></div>
+ </div>
+</section>
+
 <section class="about" id="ueber-mich">
  <div class="wrap grid">
   <div class="logo rv"><img src="img/logo.jpg" alt="Logo von 3F-DESIGN Landschaftsarchitektur"></div>
   <div class="rv d1">
-   <h2 class="h2">Planung mit persönlichem Ansprechpartner</h2>
+   <h2 class="h2">Planung mit festem Ansprechpartner</h2>
    <p>Bei mir sprechen Sie direkt mit dem Landschaftsarchitekten, der Ihr Projekt plant. Keine Weitergabe, keine Zwischenstationen.</p>
-   <p>Mein Büro liegt auf Langeoog. Als Landschaftsarchitekt bin ich Mitglied der Architektenkammer Niedersachsen und rechne nach der HOAI ab.</p>
+   <p>Mein Büro liegt auf Langeoog, geplant wird dort, wo Ihr Projekt ist. Als Landschaftsarchitekt bin ich Mitglied der Architektenkammer Niedersachsen und rechne nach der HOAI ab.</p>
    <div class="facts">
     <div><b>Inhaber</b>Marko Schurig</div>
     <div><b>Beruf</b>Landschaftsarchitekt</div>
@@ -421,7 +456,7 @@ footer a{text-decoration:none;margin-left:18px}
    <details><summary>Was macht ein Landschaftsarchitekt?</summary><p>Ein Landschaftsarchitekt plant Außenanlagen, Gärten, Spielplätze und Freiflächen von der ersten Idee bis zur Umsetzung und begleitet die Bauausführung.</p></details>
    <details><summary>Planen Sie auch Spielplätze für Kitas und Gemeinden?</summary><p>Ja, Spielplätze und Kita-Außenanlagen gehören zu meinen Projekten, zum Beispiel Naturspielplätze mit Holzgeräten.</p></details>
    <details><summary>Wie wird die Planung abgerechnet?</summary><p>Als Landschaftsarchitekt arbeite ich nach der HOAI, der Honorarordnung für Architekten und Ingenieure. Nach einem ersten Gespräch erhalten Sie ein Angebot.</p></details>
-   <details><summary>Arbeiten Sie nur auf Langeoog?</summary><p>Mein Büro sitzt auf Langeoog. Wo ich Projekte plane, besprechen wir gern in einem ersten Gespräch.</p></details>
+   <details><summary>In welcher Region sind Sie tätig?</summary><p>Ich plane für Auftraggeber in der Region und darüber hinaus. Ob Ihr Projekt passt, klären wir im ersten Gespräch.</p></details>
    <details><summary>Wie starte ich ein Projekt mit 3F-DESIGN?</summary><p>Rufen Sie an oder schreiben Sie mir kurz, worum es geht. Wir klären Ziel, Fläche und Rahmen und legen den nächsten Schritt fest.</p></details>
   </div>
  </div>
@@ -458,6 +493,7 @@ footer a{text-decoration:none;margin-left:18px}
   <span><a href="https://3f-design.de/impressum/">Impressum</a><a href="https://3f-design.de/privacy-policy/">Datenschutz</a></span>
  </div>
 </footer>
+<div class="stickybar"><a href="tel:+491712211455">Anrufen</a><a href="#kontakt" class="p">Projekt anfragen</a></div>
 
 <div class="lb" id="lb" aria-hidden="true"><img alt=""></div>
 
