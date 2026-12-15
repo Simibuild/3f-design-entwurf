@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landschaftsarchitekt Langeoog | Spielplätze &amp; Freianlagen | 3F-DESIGN</title>
+<meta name="description" content="3F-DESIGN Landschaftsarchitektur von Marko Schurig auf Langeoog: Planung von Spielplätzen, Kita-Außenanlagen und Gärten nach HOAI. Form, Farbe, Funktion. Jetzt anfragen.">
+<link rel="canonical" href="https://3f-design.de/">
+<meta name="theme-color" content="#0c2b2a">
+<meta property="og:title" content="3F-DESIGN Landschaftsarchitektur, Langeoog">
+<meta property="og:description" content="Spielplätze, Kita-Außenanlagen und Gärten. Geplant mit Form, Farbe und Funktion.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/garten.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#12a899;--teal-d:#0e8579;--ink:#0c2b2a;--ink2:#134340;--sand:#f4f1ea;--white:#fff;--muted:#5c6f6d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;background:var(--teal);color:#04201e;font-weight:700;text-decoration:none;transition:transform .25s,background .25s}
+.btn:hover{background:#2dd0bf;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s}
+header.solid{background:rgba(12,43,42,.94);backdrop-filter:blur(10px);box-shadow:0 2px 24px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand img{width:44px;height:44px;border-radius:12px;background:#fff;object-fit:contain;padding:2px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;letter-spacing:.02em}
+.brand small{display:block;font-size:11px;opacity:.75;letter-spacing:.08em;margin-top:-3px}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+nav a:hover{opacity:1}
+.tel{padding:10px 20px;background:var(--teal);color:#04201e!important;border-radius:999px;font-weight:700;opacity:1!important}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:2px;background:#fff;margin:6px 10px;transition:.3s}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:-8% 0 -8% 0;background:url(img/garten.jpg) center/cover;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,43,42,.55) 0%,rgba(12,43,42,.15) 40%,rgba(12,43,42,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:84px;padding-top:140px}
+.hero h1{font-size:clamp(34px,7vw,92px);max-width:15ch;hyphens:manual;overflow-wrap:break-word}
+.hero h1 em{font-style:normal;color:#5be3d3}
+.hero p{max-width:560px;margin:26px 0 34px;font-size:clamp(17px,2vw,20px);opacity:.93}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.scrollhint{position:absolute;z-index:2;right:32px;bottom:40px;width:2px;height:70px;background:rgba(255,255,255,.3);overflow:hidden}
+.scrollhint::after{content:"";position:absolute;left:0;top:-40%;width:100%;height:40%;background:#5be3d3;animation:drip 2s infinite}
+@keyframes drip{to{top:110%}}
+
+/* Marquee Leiste */
+.strip{background:var(--ink);color:#fff;padding:22px 0;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-block;animation:slide 38s linear infinite;font-family:'Fraunces',serif;font-size:22px}
+.strip span{margin:0 26px;color:#5be3d3}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:120px 0}
+.h2{font-size:clamp(32px,4.6vw,58px);max-width:18ch}
+.lead{max-width:60ch;color:var(--muted);margin-top:22px;font-size:18px}
+
+/* Intro */
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.intro p+p{margin-top:16px}
+
+/* Entwurf zu Garten */
+.morph{background:var(--sand);padding:0}
+.morph-track{height:320vh;position:relative}
+.morph-stick{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:26px;padding-top:70px}
+.morph-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.morph-steps{display:flex;gap:10px}
+.morph-steps span{padding:9px 18px;border-radius:999px;border:1.5px solid rgba(12,43,42,.2);font-weight:600;font-size:14px;transition:.4s}
+.morph-steps span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.morph-frame{position:relative;aspect-ratio:16/9;width:100%;max-height:calc(100svh - 250px);margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(12,43,42,.55);background:#f6eedc}
+.morph-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.morph-frame img:nth-child(n+2){opacity:0}
+.morph-cap{font-size:13px;color:var(--muted)}
+
+/* 3F sticky */
+.f3{background:var(--ink);color:#fff;padding:0}
+.f3-track{height:340vh;position:relative}
+.f3-stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
+.f3-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;width:100%}
+.f3-words{position:relative;height:60vh;min-height:360px}
+.f3-word{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(40px);transition:opacity .6s,transform .6s}
+.f3-word.on{opacity:1;transform:none}
+.f3-word h2{font-size:clamp(54px,9vw,130px);color:#5be3d3}
+.f3-word p{max-width:42ch;margin-top:20px;font-size:19px;opacity:.88}
+.f3-visual{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:#082120}
+.f3-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s}
+.f3-visual img.on{opacity:1}
+.f3-dots{display:flex;gap:10px;margin-top:34px}
+.f3-dots i{width:46px;height:4px;border-radius:4px;background:rgba(255,255,255,.2);transition:.4s}
+.f3-dots i.on{background:#5be3d3}
+
+/* Leistungen alternierend */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;margin-top:100px}
+.svc.rev .svc-img{order:2}
+.svc-img{border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(12,43,42,.5)}
+.svc-img img{width:100%;height:auto;cursor:zoom-in;transition:transform 1.2s}
+.svc-img:hover img{transform:scale(1.03)}
+.svc h3{font-size:clamp(28px,3.4vw,42px)}
+.svc p{margin-top:16px;color:var(--muted)}
+.svc ul{margin-top:20px;list-style:none}
+.svc li{padding:10px 0 10px 30px;position:relative;border-bottom:1px solid rgba(12,43,42,.12)}
+.svc li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:2px;background:var(--teal)}
+
+/* Phasen */
+.phases{background:var(--white)}
+.phase-list{margin-top:60px;position:relative;display:grid;gap:0}
+.phase-line{position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:rgba(12,43,42,.12)}
+.phase-fill{position:absolute;left:23px;top:10px;width:2px;height:0;background:var(--teal)}
+.phase{display:grid;grid-template-columns:48px 1fr;gap:28px;padding:26px 0;position:relative}
+.phase b{width:48px;height:48px;border-radius:50%;background:var(--sand);border:2px solid rgba(12,43,42,.15);display:grid;place-items:center;font-family:'Fraunces',serif;position:relative;z-index:1;transition:.4s}
+.phase.on b{background:var(--teal);border-color:var(--teal);color:#04201e}
+.phase h3{font-size:26px}
+.phase p{color:var(--muted);margin-top:6px;max-width:62ch}
+
+/* Projekte */
+.proj{columns:2 380px;column-gap:24px;margin-top:60px}
+.proj figure{break-inside:avoid;margin:0 0 24px;border-radius:18px;overflow:hidden;background:var(--ink);position:relative}
+.proj img{width:100%;height:auto;cursor:zoom-in;transition:transform .9s}
+.proj figure:hover img{transform:scale(1.04)}
+.proj figcaption{position:absolute;left:0;right:0;bottom:0;padding:50px 22px 18px;color:#fff;background:linear-gradient(transparent,rgba(12,43,42,.88));font-weight:600}
+.proj figcaption small{display:block;font-weight:400;opacity:.8}
+
+/* Über */
+.about{background:var(--ink2);color:#fff}
+.about .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.about .logo{background:#fff;border-radius:28px;padding:30px;display:grid;place-items:center}
+.about .logo img{width:100%;max-width:340px;height:auto}
+.about p{opacity:.9;margin-top:18px;max-width:58ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.facts div{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px;font-size:15px}
+.facts b{display:block;color:#5be3d3;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+
+/* FAQ */
+details{border-bottom:1px solid rgba(12,43,42,.15);padding:22px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--teal-d);transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--muted);max-width:70ch}
+.faq{max-width:860px;margin-top:40px}
+
+/* Kontakt */
+.contact{background:var(--ink);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.contact a.big{display:block;font-family:'Fraunces',serif;font-size:clamp(26px,3.4vw,42px);text-decoration:none;margin-top:16px;color:#5be3d3;word-break:break-word}
+.contact address{font-style:normal;margin-top:30px;opacity:.88}
+form{display:grid;gap:14px}
+input,textarea,select{width:100%;padding:15px 18px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;font:inherit}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.55)}
+select option{color:#000}
+textarea{min-height:130px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid #5be3d3;border-color:transparent}
+.note{font-size:13px;opacity:.65}
+footer{background:#071f1e;color:rgba(255,255,255,.7);padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none;margin-left:18px}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(46px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;background:rgba(5,20,19,.94);z-index:100;display:none;place-items:center;padding:30px;cursor:zoom-out}
+.lb.open{display:grid}
+.lb img{max-width:94vw;max-height:90vh;object-fit:contain;border-radius:8px}
+
+@media(max-width:900px){
+ section{padding:80px 0}
+ .intro,.svc,.about .grid,.contact .grid,.f3-grid{grid-template-columns:1fr;gap:34px}
+ .svc.rev .svc-img{order:0}
+ .svc{margin-top:70px}
+ .burger{display:block}
+ nav ul{position:fixed;inset:76px 0 auto 0;background:var(--ink);flex-direction:column;padding:30px;gap:22px;transform:translateY(-130%);transition:.4s}
+ nav ul.open{transform:none}
+ .f3-words{height:44vh;min-height:260px}
+ .f3-visual{order:-1}
+ .scrollhint{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .rv{opacity:1;transform:none;transition:none}
+ .strip div,.scrollhint::after{animation:none}
+ html{scroll-behavior:auto}
+}
+</style>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@graph":[
+  {
+   "@type":["LocalBusiness","ProfessionalService"],
+   "@id":"https://3f-design.de/#business",
+   "name":"3F-DESIGN Landschaftsarchitektur",
+   "slogan":"Form.Farbe.Funktion.",
+   "url":"https://3f-design.de/",
+   "telephone":"+491712211455",
+   "email":"mschurig@3f-design.de",
+   "image":"https://3f-design.de/img/garten.jpg",
+   "founder":{"@type":"Person","name":"Marko Schurig","jobTitle":"Landschaftsarchitekt"},
+   "address":{"@type":"PostalAddress","streetAddress":"Hauptstraße 13","postalCode":"26465","addressLocality":"Langeoog","addressRegion":"Niedersachsen","addressCountry":"DE"},
+   "vatID":"DE227746999",
+   "knowsAbout":["Spielplatzplanung","Kita Außenanlagen","Gartenplanung","Freianlagenplanung","Bauleitung"]
+  },
+  {
+   "@type":"FAQPage",
+   "mainEntity":[
+    {"@type":"Question","name":"Was macht ein Landschaftsarchitekt?","acceptedAnswer":{"@type":"Answer","text":"Ein Landschaftsarchitekt plant Außenanlagen, Gärten, Spielplätze und Freiflächen von der ersten Idee bis zur Umsetzung und begleitet die Bauausführung."}},
+    {"@type":"Question","name":"Planen Sie auch Spielplätze für Kitas und Gemeinden?","acceptedAnswer":{"@type":"Answer","text":"Ja, Spielplätze und Kita-Außenanlagen gehören zu meinen Projekten, zum Beispiel Naturspielplätze mit Holzgeräten."}},
+    {"@type":"Question","name":"Wie wird die Planung abgerechnet?","acceptedAnswer":{"@type":"Answer","text":"Als Landschaftsarchitekt arbeite ich nach der HOAI, der Honorarordnung für Architekten und Ingenieure. Nach einem ersten Gespräch erhalten Sie ein Angebot."}},
+    {"@type":"Question","name":"Arbeiten Sie nur auf Langeoog?","acceptedAnswer":{"@type":"Answer","text":"Mein Büro sitzt auf Langeoog. Wo ich Projekte plane, besprechen wir gern in einem ersten Gespräch."}},
+    {"@type":"Question","name":"Wie starte ich ein Projekt mit 3F-DESIGN?","acceptedAnswer":{"@type":"Answer","text":"Rufen Sie an oder schreiben Sie mir kurz, worum es geht. Wir klären Ziel, Fläche und Rahmen und legen den nächsten Schritt fest."}}
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header id="hdr">
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="3F-DESIGN Startseite">
+   <img src="img/logo.jpg" alt="Logo 3F-DESIGN Landschaftsarchitektur">
+   <span><b>3F-DESIGN</b><small>LANDSCHAFTSARCHITEKTUR</small></span>
+  </a>
+  <nav aria-label="Hauptmenü">
+   <button class="burger" id="burger" aria-label="Menü öffnen"><span></span><span></span></button>
+   <ul id="menu">
+    <li><a href="#leistungen">Leistungen</a></li>
+    <li><a href="#projekte">Projekte</a></li>
+    <li><a href="#ablauf">Ablauf</a></li>
+    <li><a href="#ueber-mich">Über mich</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a class="tel" href="tel:+491712211455">0171 2211455</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+
+<section class="hero" style="padding:0">
+ <div class="hero-bg" id="heroBg" role="img" aria-label="Gestalteter Garten mit Rasenfläche, Staudenbeeten und Gartenhaus"></div>
+ <div class="wrap">
+  <h1>Landschafts&shy;architektur <em>von der Insel</em> Langeoog</h1>
+  <p>Ich plane Spielplätze, Kita-Außenanlagen und Gärten. Mit klarer Form, durchdachter Farbe und echter Funktion.</p>
+  <div class="cta">
+   <a class="btn" href="tel:+491712211455">Jetzt anrufen</a>
+   <a class="btn ghost" href="#kontakt">Projekt anfragen</a>
+  </div>
+ </div>
+ <div class="scrollhint" aria-hidden="true"></div>
+</section>
+
+<div class="strip" aria-hidden="true"><div>
+ <span>◆</span>Spielplätze<span>◆</span>Kita-Außenanlagen<span>◆</span>Gärten<span>◆</span>Freianlagen<span>◆</span>Bauleitung<span>◆</span>Form.Farbe.Funktion.
+ <span>◆</span>Spielplätze<span>◆</span>Kita-Außenanlagen<span>◆</span>Gärten<span>◆</span>Freianlagen<span>◆</span>Bauleitung<span>◆</span>Form.Farbe.Funktion.
+</div></div>
+
+<section>
+ <div class="wrap intro">
+  <div class="rv">
+   <h2 class="h2">Außenräume, die gut aussehen und funktionieren.</h2>
+  </div>
+  <div class="rv d1">
+   <p>Ein Spielplatz muss Kinder begeistern und sicher sein. Ein Garten soll schön aussehen und im Alltag funktionieren. Das gelingt, wenn Gestaltung und Nutzung von Anfang an zusammen gedacht werden.</p>
+   <p>Ich bin Marko Schurig, Landschaftsarchitekt mit Büro auf Langeoog, eingetragen bei der Architektenkammer Niedersachsen. Ich begleite Ihr Projekt von der ersten Skizze bis zur fertigen Fläche.</p>
+  </div>
+ </div>
+</section>
+
+<!-- Entwurf zum fertigen Garten: scrollgesteuert -->
+<section class="morph" id="entwurf" aria-label="Vom Entwurf zum fertigen Garten">
+ <div class="morph-track" id="morphTrack">
+  <div class="morph-stick">
+   <div class="wrap" style="width:100%">
+    <div class="morph-head">
+     <h2 class="h2" style="max-width:16ch">Vom Plan zum fertigen Garten.</h2>
+     <div class="morph-steps" aria-hidden="true"><span class="on">Entwurf</span><span>Gestaltung</span><span>Fertig</span></div>
+    </div>
+    <div class="morph-frame" style="margin-top:26px">
+     <img src="img/ki-plan.jpg" alt="Planzeichnung eines Gartens mit Spielbereich in der Draufsicht" loading="lazy">
+     <img src="img/ki-aquarell.jpg" alt="Kolorierter Gartenplan mit Rasen, Beeten und Spielturm" loading="lazy">
+     <img src="img/ki-fertig.jpg" alt="Fertig angelegter Garten mit Pavillon, Staudenbeeten und Spielplatz aus der Luft" loading="lazy">
+    </div>
+    <p class="morph-cap" style="margin-top:12px">Illustration zur Veranschaulichung, kein Kundenprojekt. Scrollen Sie, um den Entwurf wachsen zu sehen.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- Form Farbe Funktion: Sticky Scroll -->
+<section class="f3" id="drei-f" aria-label="Form, Farbe, Funktion">
+ <div class="f3-track" id="f3Track">
+  <div class="f3-stick">
+   <div class="wrap f3-grid">
+    <div>
+     <div class="f3-words">
+      <div class="f3-word on"><h2>Form.</h2><p>Jede Fläche bekommt eine klare Linie. Wege, Beete und Spielbereiche folgen einem Gedanken statt dem Zufall.</p></div>
+      <div class="f3-word"><h2>Farbe.</h2><p>Holz, Grün, rote Dächer und lebendige Bepflanzung. Farbe schafft Orientierung und Stimmung im Außenraum.</p></div>
+      <div class="f3-word"><h2>Funktion.</h2><p>Der Entwurf muss im Alltag funktionieren: sicher, pflegeleicht und passend für alle, die die Fläche nutzen.</p></div>
+     </div>
+     <div class="f3-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+    </div>
+    <div class="f3-visual">
+     <img class="on" src="img/naturspielplatz-luftbild.jpg" alt="Luftbild eines Naturspielplatzes aus Holz mit Klettertürmen und Netz" loading="lazy">
+     <img src="img/spielplatz-wandmalerei.jpg" alt="Kita-Außengelände mit Holzspielgeräten, rotem Spielhaus und Wandmalerei" loading="lazy">
+     <img src="img/garten.jpg" alt="Gartenanlage mit geschwungenen Beeten, Rasen und Terrasse" loading="lazy">
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="leistungen">
+ <div class="wrap">
+  <h2 class="h2 rv">Meine Leistungen</h2>
+  <p class="lead rv d1">Drei Schwerpunkte, die ich von der Planung bis zur Ausführung betreue.</p>
+
+  <div class="svc">
+   <div class="svc-img rv"><img src="img/spielplatz-kita-holz.jpg" alt="Spielplatz mit Holzspielhaus, Rutsche und Brücke in herbstlichem Garten" loading="lazy"></div>
+   <div class="rv d1">
+    <h3>Spielplätze und Kita-Außenanlagen</h3>
+    <p>Naturnahe Spielräume aus Holz, die Kinder fordern und Erzieherinnen den Alltag leichter machen.</p>
+    <ul>
+     <li>Planung von Spielbereichen und Spielgeräten</li>
+     <li>Gestaltung von Kita- und Schulhöfen</li>
+     <li>Wegeführung, Bepflanzung und Aufenthaltsbereiche</li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="svc rev">
+   <div class="svc-img rv"><img src="img/garten.jpg" alt="Gartenplanung mit Staudenbeeten, Rasen und Pflasterweg" loading="lazy"></div>
+   <div class="rv d1">
+    <h3>Gärten und Freianlagen</h3>
+    <p>Private und gewerbliche Außenanlagen mit eigenem Charakter, vom Wegenetz bis zur Terrasse.</p>
+    <ul>
+     <li>Entwurf und Gestaltungskonzept</li>
+     <li>Pflanzplanung mit Blick auf Pflegeaufwand</li>
+     <li>Beläge, Mauern, Terrassen und Beleuchtung</li>
+    </ul>
+   </div>
+  </div>
+
+  <div class="svc">
+   <div class="svc-img rv"><img src="img/baustelle.jpg" alt="Baustelle mit Radlader, Minibagger und Natursteinblöcken bei Erdarbeiten" loading="lazy"></div>
+   <div class="rv d1">
+    <h3>Ausschreibung und Bauleitung</h3>
+    <p>Ich begleite die Umsetzung vor Ort, damit gebaut wird, was geplant wurde.</p>
+    <ul>
+     <li>Leistungsverzeichnis und Angebotsvergleich</li>
+     <li>Bauüberwachung und Abnahme</li>
+     <li>Abstimmung mit Betrieben und Auftraggebern</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="phases" id="ablauf">
+ <div class="wrap">
+  <h2 class="h2 rv">So läuft ein Projekt ab</h2>
+  <div class="phase-list" id="phaseList">
+   <div class="phase-line"></div><div class="phase-fill" id="phaseFill"></div>
+   <div class="phase rv"><b>1</b><div><h3>Erstgespräch</h3><p>Wir klären Ziel, Fläche, Nutzer und Rahmen. Ich sehe mir die Fläche an oder wir sprechen am Telefon.</p></div></div>
+   <div class="phase rv"><b>2</b><div><h3>Entwurf</h3><p>Sie erhalten ein Gestaltungskonzept mit Plan, in dem Form, Farbe und Funktion nachvollziehbar sind.</p></div></div>
+   <div class="phase rv"><b>3</b><div><h3>Planung und Ausschreibung</h3><p>Aus dem Entwurf wird eine genaue Ausführungsplanung. Betriebe bekommen eine klare Leistungsbeschreibung.</p></div></div>
+   <div class="phase rv"><b>4</b><div><h3>Bauleitung und Abnahme</h3><p>Ich begleite den Bau, achte auf Qualität und Termine und nehme die fertige Anlage mit Ihnen ab.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="projekte">
+ <div class="wrap">
+  <h2 class="h2 rv">Projekte</h2>
+  <p class="lead rv d1">Ein Einblick in Spielplätze, Gärten und Baustellen. Klicken Sie auf ein Bild, um es groß zu sehen.</p>
+  <div class="proj">
+   <figure class="rv"><img src="img/naturspielplatz-luftbild.jpg" alt="Naturspielplatz aus Holz mit Türmen und Kletternetz aus der Luft" loading="lazy"><figcaption>Naturspielplatz<small>Luftaufnahme</small></figcaption></figure>
+   <figure class="rv d1"><img src="img/spielplatz-wandmalerei.jpg" alt="Kita-Außenanlage mit Holzklettergerüst, Sandkasten und Wandmalerei" loading="lazy"><figcaption>Kita-Außenanlage<small>Holzgeräte und Sandspiel</small></figcaption></figure>
+   <figure class="rv"><img src="img/spielplatz-kita-holz.jpg" alt="Spielanlage mit rotem Dach und Edelstahlrutsche" loading="lazy"><figcaption>Spielanlage<small>Holzhaus mit Rutsche</small></figcaption></figure>
+   <figure class="rv d1"><img src="img/garten.jpg" alt="Gartenanlage mit Gartenhaus aus Glas und gepflasterten Wegen" loading="lazy"><figcaption>Gartenanlage<small>Rasen, Stauden und Terrasse</small></figcaption></figure>
+   <figure class="rv"><img src="img/baustelle.jpg" alt="Bauphase mit Minibagger und Natursteinen" loading="lazy"><figcaption>Bauphase<small>Erdarbeiten und Naturstein</small></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="ueber-mich">
+ <div class="wrap grid">
+  <div class="logo rv"><img src="img/logo.jpg" alt="Logo von 3F-DESIGN Landschaftsarchitektur"></div>
+  <div class="rv d1">
+   <h2 class="h2">Planung mit persönlichem Ansprechpartner</h2>
+   <p>Bei mir sprechen Sie direkt mit dem Landschaftsarchitekten, der Ihr Projekt plant. Keine Weitergabe, keine Zwischenstationen.</p>
+   <p>Mein Büro liegt auf Langeoog. Als Landschaftsarchitekt bin ich Mitglied der Architektenkammer Niedersachsen und rechne nach der HOAI ab.</p>
+   <div class="facts">
+    <div><b>Inhaber</b>Marko Schurig</div>
+    <div><b>Beruf</b>Landschaftsarchitekt</div>
+    <div><b>Kammer</b>Architektenkammer Niedersachsen</div>
+    <div><b>Sitz</b>Langeoog</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <h2 class="h2 rv">Häufige Fragen</h2>
+  <div class="faq rv d1">
+   <details><summary>Was macht ein Landschaftsarchitekt?</summary><p>Ein Landschaftsarchitekt plant Außenanlagen, Gärten, Spielplätze und Freiflächen von der ersten Idee bis zur Umsetzung und begleitet die Bauausführung.</p></details>
+   <details><summary>Planen Sie auch Spielplätze für Kitas und Gemeinden?</summary><p>Ja, Spielplätze und Kita-Außenanlagen gehören zu meinen Projekten, zum Beispiel Naturspielplätze mit Holzgeräten.</p></details>
+   <details><summary>Wie wird die Planung abgerechnet?</summary><p>Als Landschaftsarchitekt arbeite ich nach der HOAI, der Honorarordnung für Architekten und Ingenieure. Nach einem ersten Gespräch erhalten Sie ein Angebot.</p></details>
+   <details><summary>Arbeiten Sie nur auf Langeoog?</summary><p>Mein Büro sitzt auf Langeoog. Wo ich Projekte plane, besprechen wir gern in einem ersten Gespräch.</p></details>
+   <details><summary>Wie starte ich ein Projekt mit 3F-DESIGN?</summary><p>Rufen Sie an oder schreiben Sie mir kurz, worum es geht. Wir klären Ziel, Fläche und Rahmen und legen den nächsten Schritt fest.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="kontakt">
+ <div class="wrap grid">
+  <div class="rv">
+   <h2 class="h2">Erzählen Sie mir von Ihrem Projekt.</h2>
+   <a class="big" href="tel:+491712211455">0171 2211455</a>
+   <a class="big" href="mailto:mschurig@3f-design.de" style="font-size:clamp(20px,2.4vw,28px);margin-top:8px">mschurig@3f-design.de</a>
+   <address>3F-DESIGN Landschaftsarchitektur<br>Marko Schurig<br>Hauptstraße 13<br>26465 Langeoog</address>
+  </div>
+  <form class="rv d1" action="mailto:mschurig@3f-design.de" method="post" enctype="text/plain">
+   <input type="text" name="Name" placeholder="Ihr Name" required autocomplete="name">
+   <input type="email" name="E-Mail" placeholder="Ihre E-Mail" required autocomplete="email">
+   <select name="Thema" aria-label="Thema">
+    <option>Spielplatz oder Kita-Außenanlage</option>
+    <option>Garten oder Freianlage</option>
+    <option>Bauleitung</option>
+    <option>Sonstiges</option>
+   </select>
+   <textarea name="Nachricht" placeholder="Worum geht es?"></textarea>
+   <button class="btn" type="submit" style="justify-content:center;border:0;cursor:pointer;font:inherit;font-weight:700">Anfrage senden</button>
+   <p class="note">Mit dem Absenden öffnet sich Ihr E-Mail-Programm. Entwurfsstand: Formular wird beim Livegang angebunden.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 3F-DESIGN Landschaftsarchitektur, Marko Schurig</span>
+  <span><a href="https://3f-design.de/impressum/">Impressum</a><a href="https://3f-design.de/privacy-policy/">Datenschutz</a></span>
+ </div>
+</footer>
+
+<div class="lb" id="lb" aria-hidden="true"><img alt=""></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const hdr=$('#hdr'),bg=$('#heroBg');
+/* Header + Parallax */
+function onScroll(){
+ const y=scrollY;
+ hdr.classList.toggle('solid',y>40);
+ if(y<innerHeight*1.2) bg.style.transform=`translate3d(0,${y*.22}px,0) scale(${1+y*.00012})`;
+ /* Entwurf zu Garten */
+ const mt=$('#morphTrack'),mr=mt.getBoundingClientRect();
+ const mp=Math.min(1,Math.max(0,-mr.top/(mt.offsetHeight-innerHeight)));
+ const cl=v=>Math.min(1,Math.max(0,v));
+ const mi=$$('.morph-frame img');
+ mi[1].style.opacity=cl((mp-.15)/.25);
+ mi[2].style.opacity=cl((mp-.6)/.25);
+ $$('.morph-steps span').forEach((e,k)=>e.classList.toggle('on',k===(mp<.35?0:mp<.75?1:2)));
+ /* 3F sticky */
+ const t=$('#f3Track'),r=t.getBoundingClientRect();
+ const p=Math.min(.999,Math.max(0,-r.top/(t.offsetHeight-innerHeight)));
+ const i=Math.floor(p*3);
+ $$('.f3-word').forEach((e,k)=>e.classList.toggle('on',k===i));
+ $$('.f3-visual img').forEach((e,k)=>e.classList.toggle('on',k===i));
+ $$('.f3-dots i').forEach((e,k)=>e.classList.toggle('on',k<=i));
+ /* Ablauf-Linie */
+ const L=$('#phaseList'),lr=L.getBoundingClientRect();
+ const pp=Math.min(1,Math.max(0,(innerHeight*.6-lr.top)/lr.height));
+ $('#phaseFill').style.height=(pp*(lr.height-20))+'px';
+ const ph=$$('.phase');
+ ph.forEach(e=>{const b=e.getBoundingClientRect();e.classList.toggle('on',b.top<innerHeight*.6)});
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* Reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach(e=>io.observe(e));
+/* Menü */
+$('#burger').onclick=()=>$('#menu').classList.toggle('open');
+$$('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('open'));
+/* Lightbox */
+const lb=$('#lb');
+$$('.proj img,.svc-img img').forEach(i=>i.addEventListener('click',()=>{lb.querySelector('img').src=i.src;lb.querySelector('img').alt=i.alt;lb.classList.add('open')}));
+lb.onclick=()=>lb.classList.remove('open');
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
